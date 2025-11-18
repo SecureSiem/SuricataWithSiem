@@ -1,4 +1,4 @@
-# SURICATA-Installation-Integration-with-wazuh
+# SURICATA-Installation-And-Integration-With-WAZUH
 This repository contains the installation and integration guide for suricata with wazuh
 
 # FOR UBUNTU
